@@ -14,7 +14,7 @@ local Scripts = {
     },
     [142823291] = {
         Name = "MM2",
-        Url = "https://raw.githubusercontent.com/val-2202/test/refs/heads/main/out.lua"
+        Url = "https://raw.githubusercontent.com/val-2202/test2/refs/heads/main/out.lua.txt"
     }
 }
 
