@@ -13,7 +13,7 @@ local Scripts = {
         Url = "https://raw.githubusercontent.com/val-2202/test2/refs/heads/main/outf.lua.txt"
     },
     [83645629621104] = {
-        Name = "Forsaken",
+        Name = "[N]Forsaken",
         Url = "https://raw.githubusercontent.com/val-2202/test2/refs/heads/main/outf.lua.txt"
     },
     [142823291] = {
